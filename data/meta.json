@@ -1,21 +1,21 @@
 {
- "generated_utc": "2026-12-24 22:46",
+ "generated_utc": "2026-12-24 23:02",
  "note": "Semua waktu UTC. Hanya candle close. Pasar tutup Jumat 22:00 UTC (musim dingin AS).",
  "instruments": {
   "EURUSD": {
    "status": "OK",
    "source": "EURUSD=X",
-   "h1": 1059,
+   "h1": 1060,
    "h4": 270,
-   "last_h1_start": "2026-12-24 21:00",
+   "last_h1_start": "2026-12-24 22:00",
    "last_h4_start": "2026-12-24 18:00"
   },
   "GBPUSD": {
    "status": "OK",
    "source": "GBPUSD=X",
-   "h1": 1059,
+   "h1": 1060,
    "h4": 270,
-   "last_h1_start": "2026-12-24 21:00",
+   "last_h1_start": "2026-12-24 22:00",
    "last_h4_start": "2026-12-24 18:00"
   },
   "AUDUSD": {
@@ -29,25 +29,25 @@
   "NZDUSD": {
    "status": "OK",
    "source": "NZDUSD=X",
-   "h1": 1059,
+   "h1": 1060,
    "h4": 270,
-   "last_h1_start": "2026-12-24 21:00",
+   "last_h1_start": "2026-12-24 22:00",
    "last_h4_start": "2026-12-24 18:00"
   },
   "USDJPY": {
    "status": "OK",
    "source": "USDJPY=X",
-   "h1": 1059,
+   "h1": 1060,
    "h4": 270,
-   "last_h1_start": "2026-12-24 21:00",
+   "last_h1_start": "2026-12-24 22:00",
    "last_h4_start": "2026-12-24 18:00"
   },
   "USDCAD": {
    "status": "OK",
    "source": "USDCAD=X",
-   "h1": 1059,
+   "h1": 1060,
    "h4": 270,
-   "last_h1_start": "2026-12-24 21:00",
+   "last_h1_start": "2026-12-24 22:00",
    "last_h4_start": "2026-12-24 18:00"
   },
   "USDCHF": {
@@ -69,9 +69,9 @@
   "EURJPY": {
    "status": "OK",
    "source": "EURJPY=X",
-   "h1": 1059,
+   "h1": 1060,
    "h4": 270,
-   "last_h1_start": "2026-12-24 21:00",
+   "last_h1_start": "2026-12-24 22:00",
    "last_h4_start": "2026-12-24 18:00"
   },
   "EURAUD": {
@@ -85,17 +85,17 @@
   "EURNZD": {
    "status": "OK",
    "source": "EURNZD=X",
-   "h1": 1059,
+   "h1": 1060,
    "h4": 270,
-   "last_h1_start": "2026-12-24 21:00",
+   "last_h1_start": "2026-12-24 22:00",
    "last_h4_start": "2026-12-24 18:00"
   },
   "EURCAD": {
    "status": "OK",
    "source": "EURCAD=X",
-   "h1": 1059,
+   "h1": 1060,
    "h4": 270,
-   "last_h1_start": "2026-12-24 21:00",
+   "last_h1_start": "2026-12-24 22:00",
    "last_h4_start": "2026-12-24 18:00"
   },
   "EURCHF": {
@@ -109,9 +109,9 @@
   "GBPJPY": {
    "status": "OK",
    "source": "GBPJPY=X",
-   "h1": 1059,
+   "h1": 1060,
    "h4": 270,
-   "last_h1_start": "2026-12-24 21:00",
+   "last_h1_start": "2026-12-24 22:00",
    "last_h4_start": "2026-12-24 18:00"
   },
   "GBPAUD": {
@@ -125,17 +125,17 @@
   "GBPNZD": {
    "status": "OK",
    "source": "GBPNZD=X",
-   "h1": 1059,
+   "h1": 1060,
    "h4": 270,
-   "last_h1_start": "2026-12-24 21:00",
+   "last_h1_start": "2026-12-24 22:00",
    "last_h4_start": "2026-12-24 18:00"
   },
   "GBPCAD": {
    "status": "OK",
    "source": "GBPCAD=X",
-   "h1": 1059,
+   "h1": 1060,
    "h4": 270,
-   "last_h1_start": "2026-12-24 21:00",
+   "last_h1_start": "2026-12-24 22:00",
    "last_h4_start": "2026-12-24 18:00"
   },
   "GBPCHF": {
@@ -149,81 +149,81 @@
   "AUDJPY": {
    "status": "OK",
    "source": "AUDJPY=X",
-   "h1": 1059,
+   "h1": 1060,
    "h4": 270,
-   "last_h1_start": "2026-12-24 21:00",
+   "last_h1_start": "2026-12-24 22:00",
    "last_h4_start": "2026-12-24 18:00"
   },
   "AUDNZD": {
    "status": "OK",
    "source": "AUDNZD=X",
-   "h1": 1059,
+   "h1": 1060,
    "h4": 270,
-   "last_h1_start": "2026-12-24 21:00",
+   "last_h1_start": "2026-12-24 22:00",
    "last_h4_start": "2026-12-24 18:00"
   },
   "AUDCAD": {
    "status": "OK",
    "source": "AUDCAD=X",
-   "h1": 1059,
+   "h1": 1060,
    "h4": 270,
-   "last_h1_start": "2026-12-24 21:00",
+   "last_h1_start": "2026-12-24 22:00",
    "last_h4_start": "2026-12-24 18:00"
   },
   "AUDCHF": {
    "status": "OK",
    "source": "AUDCHF=X",
-   "h1": 1059,
+   "h1": 1060,
    "h4": 270,
-   "last_h1_start": "2026-12-24 21:00",
+   "last_h1_start": "2026-12-24 22:00",
    "last_h4_start": "2026-12-24 18:00"
   },
   "NZDJPY": {
    "status": "OK",
    "source": "NZDJPY=X",
-   "h1": 1059,
+   "h1": 1060,
    "h4": 270,
-   "last_h1_start": "2026-12-24 21:00",
+   "last_h1_start": "2026-12-24 22:00",
    "last_h4_start": "2026-12-24 18:00"
   },
   "NZDCAD": {
    "status": "OK",
    "source": "NZDCAD=X",
-   "h1": 1059,
+   "h1": 1060,
    "h4": 270,
-   "last_h1_start": "2026-12-24 21:00",
+   "last_h1_start": "2026-12-24 22:00",
    "last_h4_start": "2026-12-24 18:00"
   },
   "NZDCHF": {
    "status": "OK",
    "source": "NZDCHF=X",
-   "h1": 1059,
+   "h1": 1060,
    "h4": 270,
-   "last_h1_start": "2026-12-24 21:00",
+   "last_h1_start": "2026-12-24 22:00",
    "last_h4_start": "2026-12-24 18:00"
   },
   "CADJPY": {
    "status": "OK",
    "source": "CADJPY=X",
-   "h1": 1059,
+   "h1": 1060,
    "h4": 270,
-   "last_h1_start": "2026-12-24 21:00",
+   "last_h1_start": "2026-12-24 22:00",
    "last_h4_start": "2026-12-24 18:00"
   },
   "CADCHF": {
    "status": "OK",
    "source": "CADCHF=X",
-   "h1": 1059,
+   "h1": 1060,
    "h4": 270,
-   "last_h1_start": "2026-12-24 21:00",
+   "last_h1_start": "2026-12-24 22:00",
    "last_h4_start": "2026-12-24 18:00"
   },
   "CHFJPY": {
    "status": "OK",
    "source": "CHFJPY=X",
-   "h1": 1059,
+   "h1": 1060,
    "h4": 270,
-   "last_h1_start": "2026-12-24 21:00",
+   "last_h1_start": "2026-12-24 22:00",
    "last_h4_start": "2026-12-24 18:00"
   },
   "XAUUSD": {
