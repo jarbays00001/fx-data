@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-25 10:18",
+ "generated_utc": "2026-12-25 11:02",
  "note": "Semua waktu UTC. Hanya candle close. Pasar tutup Jumat 22:00 UTC (musim dingin AS).",
  "instruments": {
   "EURUSD": {
@@ -45,9 +45,9 @@
   "USDCAD": {
    "status": "OK",
    "source": "USDCAD=X",
-   "h1": 1049,
+   "h1": 1050,
    "h4": 267,
-   "last_h1_start": "2026-12-25 09:00",
+   "last_h1_start": "2026-12-25 10:00",
    "last_h4_start": "2026-12-25 06:00"
   },
   "USDCHF": {
@@ -77,25 +77,25 @@
   "EURAUD": {
    "status": "OK",
    "source": "EURAUD=X",
-   "h1": 1048,
+   "h1": 1049,
    "h4": 267,
-   "last_h1_start": "2026-12-25 09:00",
+   "last_h1_start": "2026-12-25 10:00",
    "last_h4_start": "2026-12-25 06:00"
   },
   "EURNZD": {
    "status": "OK",
    "source": "EURNZD=X",
-   "h1": 1049,
+   "h1": 1050,
    "h4": 267,
-   "last_h1_start": "2026-12-25 09:00",
+   "last_h1_start": "2026-12-25 10:00",
    "last_h4_start": "2026-12-25 06:00"
   },
   "EURCAD": {
    "status": "OK",
    "source": "EURCAD=X",
-   "h1": 1049,
+   "h1": 1050,
    "h4": 267,
-   "last_h1_start": "2026-12-25 09:00",
+   "last_h1_start": "2026-12-25 10:00",
    "last_h4_start": "2026-12-25 06:00"
   },
   "EURCHF": {
@@ -133,9 +133,9 @@
   "GBPCAD": {
    "status": "OK",
    "source": "GBPCAD=X",
-   "h1": 1046,
+   "h1": 1047,
    "h4": 267,
-   "last_h1_start": "2026-12-25 08:00",
+   "last_h1_start": "2026-12-25 10:00",
    "last_h4_start": "2026-12-25 06:00"
   },
   "GBPCHF": {
@@ -165,9 +165,9 @@
   "AUDCAD": {
    "status": "OK",
    "source": "AUDCAD=X",
-   "h1": 1048,
+   "h1": 1049,
    "h4": 267,
-   "last_h1_start": "2026-12-25 09:00",
+   "last_h1_start": "2026-12-25 10:00",
    "last_h4_start": "2026-12-25 06:00"
   },
   "AUDCHF": {
