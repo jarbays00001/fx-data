@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-25 21:02",
+ "generated_utc": "2026-12-25 22:02",
  "note": "Semua waktu UTC. Hanya candle close. Pasar tutup Jumat 22:00 UTC (musim dingin AS).",
  "instruments": {
   "EURUSD": {
@@ -45,10 +45,10 @@
   "USDCAD": {
    "status": "OK",
    "source": "USDCAD=X",
-   "h1": 1060,
-   "h4": 269,
-   "last_h1_start": "2026-12-25 20:00",
-   "last_h4_start": "2026-12-25 14:00"
+   "h1": 1061,
+   "h4": 270,
+   "last_h1_start": "2026-12-25 21:00",
+   "last_h4_start": "2026-12-25 18:00"
   },
   "USDCHF": {
    "status": "OK",
@@ -133,10 +133,10 @@
   "GBPCAD": {
    "status": "OK",
    "source": "GBPCAD=X",
-   "h1": 1057,
-   "h4": 269,
-   "last_h1_start": "2026-12-25 20:00",
-   "last_h4_start": "2026-12-25 14:00"
+   "h1": 1058,
+   "h4": 270,
+   "last_h1_start": "2026-12-25 21:00",
+   "last_h4_start": "2026-12-25 18:00"
   },
   "GBPCHF": {
    "status": "OK",
@@ -165,10 +165,10 @@
   "AUDCAD": {
    "status": "OK",
    "source": "AUDCAD=X",
-   "h1": 1059,
-   "h4": 269,
-   "last_h1_start": "2026-12-25 20:00",
-   "last_h4_start": "2026-12-25 14:00"
+   "h1": 1060,
+   "h4": 270,
+   "last_h1_start": "2026-12-25 21:00",
+   "last_h4_start": "2026-12-25 18:00"
   },
   "AUDCHF": {
    "status": "OK",
@@ -189,10 +189,10 @@
   "NZDCAD": {
    "status": "OK",
    "source": "NZDCAD=X",
-   "h1": 1049,
-   "h4": 268,
-   "last_h1_start": "2026-12-25 12:00",
-   "last_h4_start": "2026-12-25 10:00"
+   "h1": 1050,
+   "h4": 269,
+   "last_h1_start": "2026-12-25 21:00",
+   "last_h4_start": "2026-12-25 18:00"
   },
   "NZDCHF": {
    "status": "OK",
