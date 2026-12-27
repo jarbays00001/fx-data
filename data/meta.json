@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-27 04:02",
+ "generated_utc": "2026-12-27 05:02",
  "note": "Semua waktu UTC. Hanya candle close. Pasar tutup Jumat 22:00 UTC (musim dingin AS).",
  "instruments": {
   "EURUSD": {
@@ -229,16 +229,16 @@
   "XAUUSD": {
    "status": "OK",
    "source": "GC=F",
-   "h1": 844,
-   "h4": 223,
+   "h1": 821,
+   "h4": 217,
    "last_h1_start": "2026-12-24 18:00",
    "last_h4_start": "2026-12-24 18:00"
   },
   "XAGUSD": {
    "status": "OK",
    "source": "SI=F",
-   "h1": 844,
-   "h4": 223,
+   "h1": 821,
+   "h4": 217,
    "last_h1_start": "2026-12-24 18:00",
    "last_h4_start": "2026-12-24 18:00"
   }
