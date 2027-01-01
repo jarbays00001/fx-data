@@ -1,5 +1,5 @@
 {
- "generated_utc": "2027-01-01 04:02",
+ "generated_utc": "2027-01-01 05:02",
  "note": "Semua waktu UTC. Hanya candle close. Pasar tutup Jumat 22:00 UTC (musim dingin AS).",
  "instruments": {
   "EURUSD": {
@@ -77,25 +77,25 @@
   "EURAUD": {
    "status": "OK",
    "source": "EURAUD=X",
-   "h1": 1029,
+   "h1": 1030,
    "h4": 263,
-   "last_h1_start": "2027-01-01 03:00",
+   "last_h1_start": "2027-01-01 04:00",
    "last_h4_start": "2026-12-31 22:00"
   },
   "EURNZD": {
    "status": "OK",
    "source": "EURNZD=X",
-   "h1": 1030,
+   "h1": 1031,
    "h4": 263,
-   "last_h1_start": "2027-01-01 03:00",
+   "last_h1_start": "2027-01-01 04:00",
    "last_h4_start": "2026-12-31 22:00"
   },
   "EURCAD": {
    "status": "OK",
    "source": "EURCAD=X",
-   "h1": 1030,
+   "h1": 1031,
    "h4": 263,
-   "last_h1_start": "2027-01-01 03:00",
+   "last_h1_start": "2027-01-01 04:00",
    "last_h4_start": "2026-12-31 22:00"
   },
   "EURCHF": {
@@ -141,9 +141,9 @@
   "GBPCHF": {
    "status": "OK",
    "source": "GBPCHF=X",
-   "h1": 1027,
+   "h1": 1028,
    "h4": 263,
-   "last_h1_start": "2027-01-01 03:00",
+   "last_h1_start": "2027-01-01 04:00",
    "last_h4_start": "2026-12-31 22:00"
   },
   "AUDJPY": {
@@ -173,9 +173,9 @@
   "AUDCHF": {
    "status": "OK",
    "source": "AUDCHF=X",
-   "h1": 1028,
+   "h1": 1029,
    "h4": 262,
-   "last_h1_start": "2027-01-01 03:00",
+   "last_h1_start": "2027-01-01 04:00",
    "last_h4_start": "2026-12-31 22:00"
   },
   "NZDJPY": {
@@ -197,9 +197,9 @@
   "NZDCHF": {
    "status": "OK",
    "source": "NZDCHF=X",
-   "h1": 1028,
+   "h1": 1029,
    "h4": 262,
-   "last_h1_start": "2027-01-01 03:00",
+   "last_h1_start": "2027-01-01 04:00",
    "last_h4_start": "2026-12-31 22:00"
   },
   "CADJPY": {
@@ -213,9 +213,9 @@
   "CADCHF": {
    "status": "OK",
    "source": "CADCHF=X",
-   "h1": 1027,
+   "h1": 1028,
    "h4": 262,
-   "last_h1_start": "2027-01-01 03:00",
+   "last_h1_start": "2027-01-01 04:00",
    "last_h4_start": "2026-12-31 22:00"
   },
   "CHFJPY": {
