@@ -1,5 +1,5 @@
 {
- "generated_utc": "2027-01-01 10:02",
+ "generated_utc": "2027-01-01 11:02",
  "note": "Semua waktu UTC. Hanya candle close. Pasar tutup Jumat 22:00 UTC (musim dingin AS).",
  "instruments": {
   "EURUSD": {
@@ -21,9 +21,9 @@
   "AUDUSD": {
    "status": "OK",
    "source": "AUDUSD=X",
-   "h1": 1024,
+   "h1": 1025,
    "h4": 262,
-   "last_h1_start": "2027-01-01 03:00",
+   "last_h1_start": "2027-01-01 10:00",
    "last_h4_start": "2027-01-01 02:00"
   },
   "NZDUSD": {
@@ -77,9 +77,9 @@
   "EURAUD": {
    "status": "OK",
    "source": "EURAUD=X",
-   "h1": 1030,
+   "h1": 1031,
    "h4": 264,
-   "last_h1_start": "2027-01-01 04:00",
+   "last_h1_start": "2027-01-01 10:00",
    "last_h4_start": "2027-01-01 02:00"
   },
   "EURNZD": {
@@ -149,9 +149,9 @@
   "AUDJPY": {
    "status": "OK",
    "source": "AUDJPY=X",
-   "h1": 1028,
+   "h1": 1029,
    "h4": 263,
-   "last_h1_start": "2027-01-01 03:00",
+   "last_h1_start": "2027-01-01 10:00",
    "last_h4_start": "2027-01-01 02:00"
   },
   "AUDNZD": {
